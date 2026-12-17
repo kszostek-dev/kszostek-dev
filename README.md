@@ -48,3 +48,13 @@ I believe good software starts with understanding the problem and choosing the r
 - **Simplicity** | ⚙️ • Clear Code • Avoiding Unnecessary Complexity
 - **Practicality** | 🔧 • Building From Scratch When It Makes Sense • Using Existing Solutions When They're a Better Fit
 - **Quality** | 🎯 • Readability • Reliability • Attention to Detail
+
+---
+
+## 🌐 | CONNECT
+
+* **GitHub** | 💻 • You’re already here!
+* ## 🌐 | CONNECT
+
+- **GitHub** | 💻 • You’re already here!
+- **Discord** | 💬 • Join the community and collaborate on projects under Kacper Szostek Studio, Est. 2025.
