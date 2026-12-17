@@ -53,8 +53,5 @@ I believe good software starts with understanding the problem and choosing the r
 
 ## 🌐 | CONNECT
 
-* **GitHub** | 💻 • You’re already here!
-* ## 🌐 | CONNECT
-
 - **GitHub** | 💻 • You’re already here!
 - **Discord** | 💬 • Join the community and collaborate on projects under Kacper Szostek Studio, Est. 2025.
